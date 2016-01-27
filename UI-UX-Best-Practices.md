@@ -1,13 +1,13 @@
 ##Why:
 
-**Quality is one of the most important things here at Teeps.**
+***Quality is one of the most important things here at Teeps.***
 
- The polish factor that we put on apps is one of the ways we differentiate ourselves from other mobile app developers and consultancies. Without following the guidelines below, we can't ensure that our quality is any better than cheap, offshore development.
+ The polish factor that we put on apps is one of the ways we differentiate ourselves from other mobile app developers and consultancies. Without following the guidelines below, *we can't ensure that our quality is any better than cheap, offshore development.*
 
-######If you are building for iOS, read this first:
+#####If you are building for iOS, read this first:
 - https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/
 
-######If you are building for Android, read this first:
+#####If you are building for Android, read this first:
 - http://developer.android.com/design/get-started/principles.html
 
 ##General
