@@ -25,7 +25,6 @@ The first order of business is to setup all needed documents and agreements.
 
 4. File and Save in the teammate's Dropbox folder.
 
------
 #### I9
 
 1. Open up the [I9](https://www.dropbox.com/s/zycqr7m0bus34ah/i9.pdf?dl=0) from Dropbox
