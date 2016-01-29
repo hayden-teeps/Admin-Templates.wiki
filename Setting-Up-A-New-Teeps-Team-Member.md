@@ -1,54 +1,81 @@
 #Hiring Checklist 
 
-##The Onboarding Process
+**The Onboarding Process**
 
 We made the following checklists to help you onboard new hires. Here at Teeps, we have two times of hiring arrangements, 
 
-**Full Time Teammates:** These team members are hired on a W2 arrangement. 
+1. Full Time Teammates: These team members are hired on a W2 arrangement. 
 
-**Contractor Teammates:** These team members are hired on a 1099 arrangement. 
-
-You will choose the appropriate checklist below.
+2. Contractor Teammates: These team members are hired on a 1099 arrangement. 
 
 
+## Onboard a Full-Time Teammate (W2):
 
-## Full-Time Teammate (W2):
+### Documents & Agreements
+
+The first order of business is to setup all needed documents and agreements.
+
+####Get Non-Disclosure Agreement signed and in place (NDA)
+
+1. Open up the [NDA template](https://www.dropbox.com/s/hpd94b0vn7wl6xt/Mutual_NDA_template%202.doc?dl=0) from Dropbox
+
+2. Modify the following highlighted document components: **Pro Tip: Ctrl-F is your friend here.**
+    + {NAME} 
+    + {Address} 
+    + {COMPANY NAME}
+    + {NAME} 
+
+3. Export the NDA as a PDF an have the new teammate sign it. 
+
+4. File and Save in the teammate's Dropbox folder.
+
+-----
+
++ [iOS Developers](https://www.dropbox.com/s/mos1pat2f7w5a7e/Junior%20iOS%20Developer.docx?dl=0)  
++ [Android Developers](https://www.dropbox.com/s/6oca28amziil0ot/Junior%20Android%20Developer.docx?dl=0)  
++ [Designer](https://www.dropbox.com/s/6oca28amziil0ot/Junior%20Android%20Developer.docx?dl=0)  
+
+#### Internal Setup
+
+
+#### Project Setup
 
 #### Get Non-Disclosure Agreement signed and in place (NDA)
 
 1. Open up the appropriate template from Dropbox
 
-+ For iOS Developers: Use [this](https://www.dropbox.com/s/mos1pat2f7w5a7e/Junior%20iOS%20Developer.docx?dl=0)  
-+ For Android Developers: Use [this](https://www.dropbox.com/s/6oca28amziil0ot/Junior%20Android%20Developer.docx?dl=0)  
-+ For Designers: Use [this](https://www.dropbox.com/s/6oca28amziil0ot/Junior%20Android%20Developer.docx?dl=0)  
++ [iOS Developers](https://www.dropbox.com/s/mos1pat2f7w5a7e/Junior%20iOS%20Developer.docx?dl=0)  
++ [Android Developers](https://www.dropbox.com/s/6oca28amziil0ot/Junior%20Android%20Developer.docx?dl=0)  
++ [Designer](https://www.dropbox.com/s/6oca28amziil0ot/Junior%20Android%20Developer.docx?dl=0)  
+
+Upon the teammate's completion of this document, file the NDA and save it in the teammate's corresponding Dropbox folder.
+
+
+#### Get W-2 in place (Taxes)
 
 
 
+#### Get set up on WiFi
 
+#### Create @teeps.org Email Account
 
-2. Get W-2 in place (Taxes)
+#### Give access to Basecamp Projects
 
-3. Get set up on WiFi
+#### Invite to Skynet (GitLab)
 
-4. Create @teeps.org Email Account
+#### Give Reporter access to any necessary projects
 
-5. Give access to Basecamp Projects
+#### Set up in Harvest
 
-6.Invite to Skynet (GitLab)
+#### Give access to relevant projects for Time Tracking
 
-7. Give Reporter access to any necessary projects
+#### Set up in Slack
 
-8. Set up in Harvest
+#### Invite to any necessary channels
 
-9. Give access to relevant projects for Time Tracking
+#### Set up in Confluence
 
-10. Set up in Slack
-
-11. Invite to any necessary channels
-
-12. Set up in Confluence
-
-####Developer Teammate (Contractor):
+####Onboard a Developer Teammate (Contractor):
 
 Get Independent Contractor Agreement signed and in place (ICA)
 Get Non-Disclosure Agreement signed and in place (NDA)
