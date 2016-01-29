@@ -1,13 +1,5 @@
 #Hiring Checklist 
 
-**The Onboarding Process**
-
-We made the following checklists to help you onboard new hires. Here at Teeps, we have two times of hiring arrangements, 
-
-1. Full Time Teammates: These team members are hired on a W2 arrangement. 
-
-2. Contractor Teammates: These team members are hired on a 1099 arrangement. 
-
 
 ## Onboard a Full-Time Teammate (W2):
 
@@ -15,7 +7,7 @@ We made the following checklists to help you onboard new hires. Here at Teeps, w
 
 The first order of business is to setup all needed documents and agreements.
 
-####Get Non-Disclosure Agreement signed and in place (NDA)
+#### Teeps Non-Disclosure Agreement 
 
 1. Open up the [NDA template](https://www.dropbox.com/s/hpd94b0vn7wl6xt/Mutual_NDA_template%202.doc?dl=0) from Dropbox
 
@@ -25,22 +17,52 @@ The first order of business is to setup all needed documents and agreements.
     + {COMPANY NAME}
     + {NAME} 
 
-3. Export the NDA as a PDF an have the new teammate sign it. 
+3. Export the NDA as a PDF and print it.
+
+4. Have the new teammate sign it. 
 
 4. File and Save in the teammate's Dropbox folder.
 
 -----
+#### I9
 
-+ [iOS Developers](https://www.dropbox.com/s/mos1pat2f7w5a7e/Junior%20iOS%20Developer.docx?dl=0)  
-+ [Android Developers](https://www.dropbox.com/s/6oca28amziil0ot/Junior%20Android%20Developer.docx?dl=0)  
-+ [Designer](https://www.dropbox.com/s/6oca28amziil0ot/Junior%20Android%20Developer.docx?dl=0)  
+1. Open up the [I9](https://www.dropbox.com/s/zycqr7m0bus34ah/i9.pdf?dl=0)
 
-#### Internal Setup
+2. Print it out. No modifications are needed here. 
+
+3. Have the new teammate sign it. 
+
+4. File and Save in the teammate's Dropbox folder.
+
+#### W-4
+
+1. Open up the [W4](https://www.dropbox.com/s/z7vds5ccvhegxsv/W4.pdf?dl=0)
+
+2. Print it out. No modifications are needed here. 
+
+3. Have the new teammate sign it. 
+
+4. File and Save in the teammate's Dropbox folder.
+
+### Internal Setup
+
+#### Wi-Fi
+
+1. Network: "BUCKO"
+
+2. Password: 13312213311331221331
+
+#### Teeps Email Address
+
+I DUNNO YET
+
+#### Slack
+
 
 
 #### Project Setup
 
-#### Get Non-Disclosure Agreement signed and in place (NDA)
+
 
 1. Open up the appropriate template from Dropbox
 
