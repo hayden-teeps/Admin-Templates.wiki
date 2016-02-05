@@ -1,8 +1,8 @@
 #What to do in your weekly project status meetings:
 
-##1. Go to a conference room with all developers on a project.
+###1. Go to a conference room with all developers on a project.
 
-##2. Get a status update from each developer.
+###2. Get a status update from each developer.
    - Which tickets did they commit to?
    - Which did they get done?
    - If they did not complete them all, why?
@@ -11,7 +11,7 @@
    - Are there still blockers?
    - Take note of what their blockers are.
 
-##3. Ask each developer about any unavoidable scope creep.
+###3. Ask each developer about any unavoidable scope creep.
 
    - Speak with the client about the unavoidable scope creep and explain what happened
    - Inform them that we will need to account for more hours, and that we need to adjust the timelines
